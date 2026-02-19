@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+meupackage.egg-info/PKG-INFO
+meupackage.egg-info/SOURCES.txt
+meupackage.egg-info/dependency_links.txt
+meupackage.egg-info/top_level.txt
+regressaosimples/__init__.py
+regressaosimples/metricas.py
+regressaosimples/modelo.py

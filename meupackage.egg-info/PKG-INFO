@@ -1,0 +1,24 @@
+Metadata-Version: 2.4
+Name: meupackage
+Version: 0.1.0
+Summary: Descrição curta do package
+Author-email: Luan L <luan.emerson.lima@gmail.com>
+License: MIT
+Description-Content-Type: text/markdown
+
+# Regressão Linear Simples
+
+Package educacional para entender regressão linear do zero.
+
+## Exemplo de uso
+
+```python
+from regressaosimples import RegressaoLinearSimples
+
+X = [1, 2, 3, 4, 5]
+Y = [2, 3, 5, 4, 6]
+
+modelo = RegressaoLinearSimples()
+modelo.fit(X, Y)
+
+print(modelo.predict([6, 7]))

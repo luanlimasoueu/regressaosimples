@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meupackage"
+version = "0.1.0"
+description = "Descrição curta do package"
+readme = "README.md"
+authors = [{ name="Luan L", email="luan.emerson.lima@gmail.com" }]
+license = { text = "MIT" }
+dependencies = []
